@@ -1,0 +1,5 @@
+{
+  "name": "tema-sepia",
+  "owner": { "name": "tema-sepia" },
+  "plugins": [{ "name": "sepia", "source": "./" }]
+}
