@@ -7,13 +7,13 @@ Um tema de leitura em tom sépia para o app desktop do Claude, inspirado na pág
 No prompt de uma sessão do Claude Code:
 
 ```
-/plugin install sepia --marketplace SEU-USUARIO/tema-sepia
+/plugin install sepia --marketplace medsond-png/tema-sepia
 ```
 
 Ou, num terminal:
 
 ```
-claude plugin install sepia --marketplace SEU-USUARIO/tema-sepia
+claude plugin install sepia --marketplace medsond-png/tema-sepia
 ```
 
 Responda `y` para adicionar o catálogo e escolha onde instalar. O tema é aplicado na próxima sessão.
